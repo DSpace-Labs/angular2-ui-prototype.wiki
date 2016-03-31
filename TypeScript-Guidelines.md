@@ -8,6 +8,9 @@ When building an Angular 2 application, you have a choice of using TypeScript, J
 5. TypeScript supports the latest features of Javascript (again see http://www.typescriptlang.org/)
 6. Code in TypeScript is more similar to Java (i.e. DSpace backend) than it would be if we used Javascript or Dart.  It also make more easily readable code than Javascript.
 
+Other references on this question:
+* https://www.quora.com/Is-it-necessary-to-learn-TypeScript-first-before-attempting-to-learn-Angular-2
+
 # How do we recommend writing TypeScript code for this app?
 
 * Because TypeScript is a superset of Javascript, you could simply write Javascript and save it into a file with a `.ts` extension (because any valid Javascript is also valid TypeScript). **We recommend AGAINST writing Javascript code in TypeScript files!**
