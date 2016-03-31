@@ -1,6 +1,6 @@
 This page seeks to document all the dependencies / tools used by our project along with the reason(s) why they are being used. 
 
-_Most of these dependencies are pulled in via our [package.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/package.json)._
+_These dependencies are pulled in via our [package.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/package.json)._
 
 * Core dependencies (`dependencies` in `package.json`):
   * [`angular2`](https://angular.io/) - UI framework (obviously)
@@ -28,7 +28,7 @@ _Most of these dependencies are pulled in via our [package.json](https://github.
   * `ssl-root-cas`
   * `style-loader`
   * `ts-loader`
-  * [`typescript`](http://www.typescriptlang.org/) - We use the TypeScript language to build all UI components. See also [[TypeScript Guidelines]].
+  * [`typescript`](http://www.typescriptlang.org/) - We use the TypeScript language to build all UI components. See also our [[TypeScript Guidelines]] and our [tsconfig.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/tsconfig.json) configuration file.
   * [`typings`](https://github.com/typings/typings) - Manages / pulls in all third-party TypeScript definitions. See also our [typings.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/typings.json) for configuration.
   * `url-loader`
   * [`webpack`](https://webpack.github.io/docs/configuration.html)
