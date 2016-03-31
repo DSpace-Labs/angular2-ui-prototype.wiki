@@ -12,3 +12,4 @@ We use TypeScript with Angular 2. Here's some resources to help with that.
 
 * http://www.typescriptlang.org/ - The official documentation for the TypeScript language. Includes links to sample code, as well as a [live in-browser editor/samples](http://www.typescriptlang.org/play/index.html).
 * http://definitelytyped.org/ - The repository for TypeScript definition files (which can be used/installed into our codebase via [Typings](https://github.com/typings/typings)
+* See also our own notes on why we chose TypeScript and our guidelines: [[TypeScript Guidelines]]
