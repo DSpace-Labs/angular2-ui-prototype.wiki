@@ -1,0 +1,14 @@
+This page features various resources to help developers learn more about the technologies used in this project.  Please feel free to link to additional resources (documentation, how-to's, example implementations, tutorials).
+
+# Angular 2 Resources
+
+* https://angular.io/docs/ts/latest/ - The official documentation for Angular 2 (with TypeScript). Includes a "5-min quick start", "step-by-step guide" and official API docs
+* https://github.com/angular/angular - The official codebase for Angular 2. Where to submit issues, follow the code progression, etc.
+* http://angularjs.blogspot.com/ - The Angular blog, which contains updates and blog posts from the Angular team.
+* https://groups.google.com/forum/#!forum/angular - Google Group for Angular 1 or 2 discussions.
+
+# TypeScript Resources
+We use TypeScript with Angular 2. Here's some resources to help with that.
+
+* http://www.typescriptlang.org/ - The official documentation for the TypeScript language. Includes links to sample code, as well as a [live in-browser editor/samples](http://www.typescriptlang.org/play/index.html).
+* http://definitelytyped.org/ - The repository for TypeScript definition files (which can be used/installed into our codebase via [Typings](https://github.com/typings/typings)
