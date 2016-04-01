@@ -9,7 +9,7 @@ This page features various resources to help developers learn more about the tec
 
 ## Specific topics
 * Dependency Injection:
-** http://blog.thoughtram.io/angular/2015/05/18/dependency-injection-in-angular-2.html - This article clearly explains the basics of dependency injection in angular 2
+  * http://blog.thoughtram.io/angular/2015/05/18/dependency-injection-in-angular-2.html - This article clearly explains the basics of dependency injection in angular 2
 
 # TypeScript Resources
 We use TypeScript with Angular 2. Here's some resources to help with that.
