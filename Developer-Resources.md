@@ -6,6 +6,7 @@ This page features various resources to help developers learn more about the tec
 * https://github.com/angular/angular - The official codebase for Angular 2. Where to submit issues, follow the code progression, etc.
 * http://angularjs.blogspot.com/ - The Angular blog, which contains updates and blog posts from the Angular team.
 * https://groups.google.com/forum/#!forum/angular - Google Group for Angular 1 or 2 discussions.
+* https://github.com/angular/universal-starter - Angular 2 Universal starter kit by @AngularClass
 
 ## Specific topics
 * Dependency Injection:
