@@ -8,6 +8,8 @@ This page features various resources to help developers learn more about the tec
 * https://groups.google.com/forum/#!forum/angular - Google Group for Angular 1 or 2 discussions.
 * https://github.com/angular/universal-starter - Angular 2 Universal starter kit by @AngularClass
 * https://angularair.com/ - A live video podcast all about Angular
+* https://github.com/AngularClass/awesome-angular2 - A curated list of awesome Angular 2 resources by @AngularClass
+* https://angularclass.github.io/awesome-angular2/ - Awesome list of Angular 2 seed repos, starters, boilerplates, examples, tutorials, components, modules, videos, and anything else in the Angular 2 ecosystem
 
 ## Specific topics
 * Dependency Injection:
