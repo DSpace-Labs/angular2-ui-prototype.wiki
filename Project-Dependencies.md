@@ -1,37 +1,47 @@
 This page seeks to document all the dependencies / tools used by our project along with the reason(s) why they are being used. 
 
-_These dependencies are pulled in via our [package.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/package.json)._
+# Dependency Lists
 
-* Core dependencies (`dependencies` in `package.json`):
-  * [`angular2`](https://angular.io/) - UI framework (obviously)
-  * [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
-  * `angular2-websocket`
-  * `express`
-  * `jquery`
-  * `preboot`
-  * `rxjs`
-  * `zone.js`
-* Development dependencies (`devDependencies` in `package.json`):
-  * `bootstrap-loader`
-  * `bootstrap-sass`
-  * `bootstrap-sass-loader`
-  * `commander`
-  * `concurrently`
-  * `css-loader`
-  * `file-loader`
-  * `http-proxy`
-  * `node-sass`
-  * [`nodemon`](http://nodemon.io/) - used to automatically restart the server when source code changes. See also our [nodemon.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/nodemon.json) for configuration.
-  * `resolve-url-loader`
-  * `rimraf`
-  * `sass-loader`
-  * `ssl-root-cas`
-  * `style-loader`
-  * `ts-loader`
-  * [`typescript`](http://www.typescriptlang.org/) - We use the TypeScript language to build all UI components. See also our [[TypeScript Guidelines]] and our [tsconfig.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/tsconfig.json) configuration file.
-  * [`typings`](https://github.com/typings/typings) - Manages / pulls in all third-party TypeScript definitions. See also our [typings.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/typings.json) for configuration.
-  * `url-loader`
-  * [`webpack`](https://webpack.github.io/docs/configuration.html)
-  * `webpack-dev-server`
-  * `webpack-merge`
-  * `ws`
+All app dependencies are pulled in via [NPM package manager](https://docs.npmjs.com/), see our [package.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/package.json).
+
+Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest/guide/npm-packages.html), our NPM dependencies are split into `dependencies` (core dependencies) and `devDependencies` (development dependencies) within the `package.json` configuration.
+
+1. [The `dependencies` section](https://angular.io/docs/ts/latest/guide/npm-packages.html#!#dependencies) should include *feature packages* (e.g. Angular 2 itself) and *polyfills*
+  * [Polyfills](https://en.wikipedia.org/wiki/Polyfill) are Javascript packages that plug gaps in the browser's Javascript implementation. Angular *requires* certain polyfills (to support cross-browser compatibility and latest Javascript features). The polyfills that Angular 2 currently requires are listed at https://angular.io/docs/ts/latest/guide/npm-packages.html#!#polyfill-packages
+2. [The `devDependencies` section](https://angular.io/docs/ts/latest/guide/npm-packages.html#!#dev-dependencies) should include packages that help us develop/transpile the application. They do not need to be deployed with the production application.
+
+## Core dependencies (`dependencies`)
+
+* [`angular2`](https://angular.io/) - UI framework (obviously)
+* [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
+* `angular2-websocket`
+* `express`
+* `jquery`
+* [`preboot`](https://www.npmjs.com/package/preboot) - Tool that allows you to record and playback any browser events that occur while the client-side application is loading. [Angular Universal uses this to control a server-rendered page and transfer state to the client-side app.](https://github.com/angular/universal/tree/master/modules/preboot)
+* `rxjs` - A polyfill for the ["Observables specification"](https://github.com/zenparsing/es-observable) currently under approval by the committee who determines standards for the JavaScript language.
+* `zone.js` - A polyfill for the ["Zone specification"](https://gist.github.com/mhevery/63fdcdf7c65886051d55) currently under approval by the committee who determines standards for the JavaScript language.
+
+## Development dependencies (`devDependencies`)
+* `bootstrap-loader`
+* `bootstrap-sass`
+* `bootstrap-sass-loader`
+* `commander`
+* [`concurrently`](https://www.npmjs.com/package/concurrently) - used to run multiple `npm` commands concurrently on Linux, Windows and Mac
+* `css-loader`
+* `file-loader`
+* `http-proxy`
+* `node-sass`
+* [`nodemon`](http://nodemon.io/) - used to automatically restart the server when source code changes. See also our [nodemon.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/nodemon.json) for configuration.
+* `resolve-url-loader`
+* `rimraf`
+* `sass-loader`
+* `ssl-root-cas`
+* `style-loader`
+* `ts-loader`
+* [`typescript`](http://www.typescriptlang.org/) - The TypeScript language server and compiler. We use the TypeScript language to build all UI components. See also our [[TypeScript Guidelines]] and our [tsconfig.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/tsconfig.json) configuration file.
+* [`typings`](https://github.com/typings/typings) - Manager for all third-party TypeScript definitions. See also our [typings.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/typings.json) for configuration.
+* `url-loader`
+* [`webpack`](https://webpack.github.io/docs/configuration.html)
+* `webpack-dev-server`
+* `webpack-merge`
+* `ws`
