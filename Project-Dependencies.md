@@ -13,13 +13,16 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 ## Core dependencies (`dependencies`)
 
 * [`angular2`](https://angular.io/) - UI framework (obviously)
+* `angular2-express-engine` - *Required by Angular Universal*
+* `angular2-hapi-engine` - *Required by Angular Universal*
 * [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
+* `angular2-universal-polyfills` - Polyfills for Angular Universal. *Required by Angular Universal*
 * `angular2-websocket`
 * `express`
 * `jquery`
-* [`preboot`](https://www.npmjs.com/package/preboot) - Tool that allows you to record and playback any browser events that occur while the client-side application is loading. [Angular Universal uses this to control a server-rendered page and transfer state to the client-side app.](https://github.com/angular/universal/tree/master/modules/preboot)
-* `rxjs` - A polyfill for the ["Observables specification"](https://github.com/zenparsing/es-observable) currently under approval by the committee who determines standards for the JavaScript language.
-* `zone.js` - A polyfill for the ["Zone specification"](https://gist.github.com/mhevery/63fdcdf7c65886051d55) currently under approval by the committee who determines standards for the JavaScript language.
+* [`preboot`](https://www.npmjs.com/package/preboot) - Tool that allows you to record and playback any browser events that occur while the client-side application is loading. [Angular Universal uses this to control a server-rendered page and transfer state to the client-side app.](https://github.com/angular/universal/tree/master/modules/preboot). *Required by Angular Universal*
+* `rxjs` - A polyfill for the ["Observables specification"](https://github.com/zenparsing/es-observable) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
+* `zone.js` - A polyfill for the ["Zone specification"](https://gist.github.com/mhevery/63fdcdf7c65886051d55) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
 
 ## Development dependencies (`devDependencies`)
 * `bootstrap-loader`
@@ -33,11 +36,12 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `node-sass`
 * [`nodemon`](http://nodemon.io/) - used to automatically restart the server when source code changes. See also our [nodemon.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/nodemon.json) for configuration.
 * `resolve-url-loader`
-* `rimraf`
+* [`rimraf`](https://www.npmjs.com/package/rimraf) - provides the Unix command `rm -rf` for Node / NPM. Used by our `package.json` to cleanup old `dist` directories.
 * `sass-loader`
 * `ssl-root-cas`
 * `style-loader`
 * `ts-loader`
+* [`typedoc`](http://typedoc.io/) - Generates documentations from TypeScript comments (like JavaDocs but for TypeScript).
 * [`typescript`](http://www.typescriptlang.org/) - The TypeScript language server and compiler. We use the TypeScript language to build all UI components. See also our [[TypeScript Guidelines]] and our [tsconfig.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/tsconfig.json) configuration file.
 * [`typings`](https://github.com/typings/typings) - Manager for all third-party TypeScript definitions. See also our [typings.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/typings.json) for configuration.
 * `url-loader`
