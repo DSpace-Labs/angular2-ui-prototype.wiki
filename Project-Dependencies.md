@@ -17,7 +17,7 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `angular2-hapi-engine` - *Required by Angular Universal*
 * [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
 * `angular2-universal-polyfills` - Polyfills for Angular Universal. *Required by Angular Universal*
-* `angular2-websocket`
+* `angular2-websocket` - **UNCLEAR IF THIS IS IN USE?**
 * `express`
 * `jquery`
 * [`preboot`](https://www.npmjs.com/package/preboot) - Tool that allows you to record and playback any browser events that occur while the client-side application is loading. [Angular Universal uses this to control a server-rendered page and transfer state to the client-side app.](https://github.com/angular/universal/tree/master/modules/preboot). *Required by Angular Universal*
@@ -29,7 +29,7 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `bootstrap-sass`
 * `bootstrap-sass-loader`
 * `commander`
-* [`concurrently`](https://www.npmjs.com/package/concurrently) - used to run multiple `npm` commands concurrently on Linux, Windows and Mac
+* [`concurrently`](https://www.npmjs.com/package/concurrently) - used to run multiple `npm` commands concurrently on Linux, Windows and Mac. Used in our `scripts` in `package.json`
 * `css-loader` - CSS loader for WebPack. Used in our `webpack.config.js` to process .scss files
 * `file-loader`
 * `http-proxy`
@@ -38,14 +38,13 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `resolve-url-loader`
 * [`rimraf`](https://www.npmjs.com/package/rimraf) - provides the Unix command `rm -rf` for Node / NPM. Used by our `package.json` to cleanup old `dist` directories.
 * `sass-loader` - SASS loader for WebPack. Used in our `webpack.config.js` to process .scss files
-* `ssl-root-cas`
+* `ssl-root-cas` - **NOT CURRENTLY IN USE** (commented out in `src/server.ts`)
 * `style-loader` - Style loader for WebPack. Used in our `webpack.config.js` to process .scss files
 * [`ts-loader`](https://github.com/TypeStrong/ts-loader) - TypeScript loader for WebPack. Used in our `webpack.config.js` to process TypeScript files
 * [`typedoc`](http://typedoc.io/) - Generates documentations from TypeScript comments (like JavaDocs but for TypeScript).
 * [`typescript`](http://www.typescriptlang.org/) - The TypeScript language server and compiler. We use the TypeScript language to build all UI components. See also our [[TypeScript Guidelines]] and our [tsconfig.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/tsconfig.json) configuration file.
 * [`typings`](https://github.com/typings/typings) - Manager for all third-party TypeScript definitions. See also our [typings.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/typings.json) for configuration.
 * `url-loader`
-* [`webpack`](https://webpack.github.io/docs/configuration.html)
-* `webpack-dev-server`
-* `webpack-merge`
-* `ws`
+* [`webpack`](https://webpack.github.io/docs/configuration.html) - WebPack is a module builder. It essentially builds/transpiles our application (see `webpack.config.js`)
+* `webpack-merge` - WebPack merge function. Used in our `webpack.config.js` to merge several module configs into one.
+* `ws` - **UNCLEAR IF THIS IS IN USE?**
