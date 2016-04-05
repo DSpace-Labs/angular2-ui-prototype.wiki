@@ -30,17 +30,17 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `bootstrap-sass-loader`
 * `commander`
 * [`concurrently`](https://www.npmjs.com/package/concurrently) - used to run multiple `npm` commands concurrently on Linux, Windows and Mac
-* `css-loader`
+* `css-loader` - CSS loader for WebPack. Used in our `webpack.config.js` to process .scss files
 * `file-loader`
 * `http-proxy`
 * `node-sass`
 * [`nodemon`](http://nodemon.io/) - used to automatically restart the server when source code changes. See also our [nodemon.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/nodemon.json) for configuration.
 * `resolve-url-loader`
 * [`rimraf`](https://www.npmjs.com/package/rimraf) - provides the Unix command `rm -rf` for Node / NPM. Used by our `package.json` to cleanup old `dist` directories.
-* `sass-loader`
+* `sass-loader` - SASS loader for WebPack. Used in our `webpack.config.js` to process .scss files
 * `ssl-root-cas`
-* `style-loader`
-* `ts-loader`
+* `style-loader` - Style loader for WebPack. Used in our `webpack.config.js` to process .scss files
+* [`ts-loader`](https://github.com/TypeStrong/ts-loader) - TypeScript loader for WebPack. Used in our `webpack.config.js` to process TypeScript files
 * [`typedoc`](http://typedoc.io/) - Generates documentations from TypeScript comments (like JavaDocs but for TypeScript).
 * [`typescript`](http://www.typescriptlang.org/) - The TypeScript language server and compiler. We use the TypeScript language to build all UI components. See also our [[TypeScript Guidelines]] and our [tsconfig.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/tsconfig.json) configuration file.
 * [`typings`](https://github.com/typings/typings) - Manager for all third-party TypeScript definitions. See also our [typings.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/typings.json) for configuration.
