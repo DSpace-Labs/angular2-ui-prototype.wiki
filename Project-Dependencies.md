@@ -20,6 +20,7 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `angular2-websocket` - **UNCLEAR IF THIS IS IN USE?**
 * `express`
 * `jquery`
+* [`ng2-translate`](https://github.com/ocombe/ng2-translate) - I18N (internationalization) library for Angular 2.
 * [`preboot`](https://www.npmjs.com/package/preboot) - Tool that allows you to record and playback any browser events that occur while the client-side application is loading. [Angular Universal uses this to control a server-rendered page and transfer state to the client-side app.](https://github.com/angular/universal/tree/master/modules/preboot). *Required by Angular Universal*
 * `rxjs` - A polyfill for the ["Observables specification"](https://github.com/zenparsing/es-observable) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
 * `zone.js` - A polyfill for the ["Zone specification"](https://gist.github.com/mhevery/63fdcdf7c65886051d55) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
