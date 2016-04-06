@@ -17,8 +17,8 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `angular2-hapi-engine` - *Required by Angular Universal*
 * [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
 * `angular2-universal-polyfills` - Polyfills for Angular Universal. *Required by Angular Universal*
-* `express`
-* `jquery`
+* [`express`](https://github.com/expressjs/express) - Web framework for Node.js. Used by our `src/server.ts`
+* `jquery` - Used / required by Bootstrap
 * [`ng2-translate`](https://github.com/ocombe/ng2-translate) - I18N (internationalization) library for Angular 2.
 * [`preboot`](https://www.npmjs.com/package/preboot) - Tool that allows you to record and playback any browser events that occur while the client-side application is loading. [Angular Universal uses this to control a server-rendered page and transfer state to the client-side app.](https://github.com/angular/universal/tree/master/modules/preboot). *Required by Angular Universal*
 * `rxjs` - A polyfill for the ["Observables specification"](https://github.com/zenparsing/es-observable) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
