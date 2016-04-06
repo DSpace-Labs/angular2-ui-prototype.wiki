@@ -17,7 +17,6 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `angular2-hapi-engine` - *Required by Angular Universal*
 * [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
 * `angular2-universal-polyfills` - Polyfills for Angular Universal. *Required by Angular Universal*
-* `angular2-websocket` - **UNCLEAR IF THIS IS IN USE?**
 * `express`
 * `jquery`
 * [`ng2-translate`](https://github.com/ocombe/ng2-translate) - I18N (internationalization) library for Angular 2.
@@ -45,4 +44,3 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `url-loader` - URL loader for WebPack. Provides a data URL for files. Used in our `webpack.config.js`.
 * [`webpack`](https://webpack.github.io/docs/configuration.html) - WebPack is a module builder. It essentially builds/transpiles our application (see `webpack.config.js`)
 * `webpack-merge` - WebPack merge function. Used in our `webpack.config.js` to merge several module configs into one.
-* `ws` - **UNCLEAR IF THIS IS IN USE?**
