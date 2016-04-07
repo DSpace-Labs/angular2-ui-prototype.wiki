@@ -40,24 +40,31 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `angular2-hapi-engine` - *Required by Angular Universal*
 * [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
 * `angular2-universal-polyfills` - Polyfills for Angular Universal. *Required by Angular Universal*
+* `css` - *Required by Angular Universal*
+* `es6-shim` - *Required by Angular 2 and ng-translate*
 * [`express`](https://github.com/expressjs/express) - Web framework for Node.js. Used by our `src/server.ts`
 * `jquery` - Used / required by Bootstrap
 * [`ng2-translate`](https://github.com/ocombe/ng2-translate) - I18N (internationalization) library for Angular 2.
+* `parse5` - *Required by Angular Universal*
 * [`preboot`](https://www.npmjs.com/package/preboot) - Tool that allows you to record and playback any browser events that occur while the client-side application is loading. [Angular Universal uses this to control a server-rendered page and transfer state to the client-side app.](https://github.com/angular/universal/tree/master/modules/preboot). *Required by Angular Universal*
+* `reflect-metadata` - *Required by Angular 2*
 * `rxjs` - A polyfill for the ["Observables specification"](https://github.com/zenparsing/es-observable) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
 * `zone.js` - A polyfill for the ["Zone specification"](https://gist.github.com/mhevery/63fdcdf7c65886051d55) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
 
 ## Development dependencies (`devDependencies`)
 * [`bootstrap-loader`](https://github.com/shakacode/bootstrap-loader) - Bootstrap loader for WebPack. Used in our `webpack.config.js` to load Bootstrap styles/scripts
 * `bootstrap-sass` - *Required by `bootstrap-loader`.*
+* `bootstrap-sass-loader` - *Required by our webpack build process*
 * [`commander`](https://www.npmjs.com/package/commander) - module which allows you to build commandline interfaces to node.js programs. Used by our `src/proxy.js` to build a commandline enabled proxy.
 * [`concurrently`](https://www.npmjs.com/package/concurrently) - used to run multiple `npm` commands concurrently on Linux, Windows and Mac. Used in our `scripts` in `package.json`
-* `css-loader` - CSS loader for WebPack. Used in our `webpack.config.js` to process .scss files. *Used by `bootstrap-loader`.* 
+* `copy-webpack-plugin` - Used in our WebPack build process, see `webpack.config.js`
+* `css-loader` - CSS loader for WebPack. Used in our `webpack.config.js` to process .scss files. *Used by `bootstrap-loader`.*
+* `file-loader` - *Required/Used by `url-loader`.*
 * [`http-proxy`](https://www.npmjs.com/package/http-proxy) - HTTP proxying library. Used by our `src/proxy.js` to provide a commandline proxy to REST calls (in order to provide [CORS headers](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing))
 * `node-sass` - *Required/Used by `bootstrap-loader`.*
 * [`nodemon`](http://nodemon.io/) - used to automatically restart the server when source code changes. See also our [nodemon.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/nodemon.json) for configuration.
-* `resolve-url-loader`
-* [`rimraf`](https://www.npmjs.com/package/rimraf) - provides the Unix command `rm -rf` for Node / NPM. Used by our `package.json` to cleanup old `dist` directories.
+* `resolve-url-loader` - *Required/Used by `bootstrap-loader`.*
+* [`rimraf`](https://www.npmjs.com/package/rimraf) - provides the Unix command `rm -rf` for Node / NPM. Used by our `package.json` to cleanup `dist` or `node_modules` directories.
 * `sass-loader` - SASS loader for WebPack. Used in our `webpack.config.js` to process .scss files. *Used by `bootstrap-loader`.* 
 * `style-loader` - Style loader for WebPack. Used in our `webpack.config.js` to process .scss files. *Used by `bootstrap-loader`.* 
 * [`ts-loader`](https://github.com/TypeStrong/ts-loader) - TypeScript loader for WebPack. Used in our `webpack.config.js` to process TypeScript files
