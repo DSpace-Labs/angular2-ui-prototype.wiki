@@ -1,5 +1,15 @@
 This page seeks to document all the dependencies / tools used by our project along with the reason(s) why they are being used. 
 
+# Managing Dependencies
+
+Here's an easy way to manage our dependencies using [`npm-check-updates`](https://github.com/tjunnone/npm-check-updates):
+
+1. Install "npm-check-updates" globally:  `npm install -g npm-check-updates`
+2. Check your "package.json" for out of date dependencies: `ncu`
+3. Optionally auto-update the versions in your "package.json": `ncu -u`
+
+Other options for `ncu` can be found at: https://github.com/tjunnone/npm-check-updates
+
 # Dependency Lists
 
 All app dependencies are pulled in via [NPM package manager](https://docs.npmjs.com/), see our [package.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/package.json).
