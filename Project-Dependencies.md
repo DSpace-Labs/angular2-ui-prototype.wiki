@@ -10,6 +10,19 @@ Here's an easy way to manage our dependencies using [`npm-check-updates`](https:
 
 Other options for `ncu` can be found at: https://github.com/tjunnone/npm-check-updates
 
+## Updating Dependencies
+
+When updating any dependencies, it is recommended to use ONE of the following, instead of directly editing the `package.json` file:
+* `ncu -u` (This updates existings dependencies to latest version using `npm-check-updates`, see above)
+* `npm install [name] --save` (This adds a new dependency to the `dependencies` list in package.json)
+* `npm install [name] --save-dev` (This adds a new dependency to the `devDependencies` list in package.json)
+
+*AFTER* updating any dependencies, please do a sanity check by running:
+* `npm run clean` (Removes your existing `./node_modules' directory, and all dependencies installed there)
+  * NOTE: On Windows, this may throw an error, even though it successfully removes the `./node_modules` directory. This seems to be known issue in `rimraf` as noted here: https://github.com/isaacs/rimraf/issues/102
+* `npm install`  (Reinstalls all dependencies. If any errors or warnings are thrown, you should fix them)
+* `npm run build` (Rebuilds our project. Again look for errors or warnings)
+
 # Dependency Lists
 
 All app dependencies are pulled in via [NPM package manager](https://docs.npmjs.com/), see our [package.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/package.json).
