@@ -9,6 +9,7 @@ This page features various resources to help developers learn more about the tec
 * http://angularjs.blogspot.com/ - The Angular blog, which contains updates and blog posts from the Angular team.
 * https://groups.google.com/forum/#!forum/angular - Google Group for Angular 1 or 2 discussions.
 * https://angularair.com/ - A live video podcast all about Angular
+* https://www.npmjs.com/package/npm-check-updates - A npm package for dependency management
 
 ## Starter / Sample Projects
 * https://angularclass.github.io/awesome-angular2/ - Awesome list of Angular 2 seed repos, starters, boilerplates, examples, tutorials, components, modules, videos, and anything else in the Angular 2 ecosystem
