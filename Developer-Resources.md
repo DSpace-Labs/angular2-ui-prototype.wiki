@@ -40,6 +40,6 @@ Here's some useful IDE tips for development with Angular 2 / TypeScript.
   * NetBeans doesn't yet have an out-of-the-box plugin for Angular2 or TypeScript. 
     * There is a third-party TypeScript plugin that works fairly well (still buggy though): https://github.com/Everlaw/nbts
   * Here's a blog post describing how to do development in NetBeans with Angular 2 and TypeScript: https://jaxenter.com/typescript-angular-2-and-netbeans-ide-an-unbeatable-trio-125443.html
-* [Atom IDE](https://atom.io/)
-  * Atom is a very basic IDE, but has very good support for TypeScript + Angular 2
+* [Atom Editor](https://atom.io/)
+  * Atom is more a powerful text editor than full IDE, but has excellent support for TypeScript + Angular 2
   * There's an [`atom-typescript`](https://atom.io/packages/atom-typescript) plugin that provides excellent support for TypeScript
