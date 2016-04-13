@@ -41,22 +41,22 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
 * `angular2-universal-polyfills` - Polyfills for Angular Universal. *Required by Angular Universal*
 * `css` - *Required by Angular Universal*
-* `es6-shim` - *Required by Angular 2 and ng-translate*
+* `es6-shim` - Enables usage of ES6 (Javascript) functionality for browsers without native ES6 support. *Required by Angular 2 and ng-translate*
 * [`express`](https://github.com/expressjs/express) - Web framework for Node.js. Used by our `src/server.ts`
 * `jquery` - Used / required by Bootstrap
 * [`ng2-translate`](https://github.com/ocombe/ng2-translate) - I18N (internationalization) library for Angular 2.
 * `parse5` - *Required by Angular Universal*
 * [`preboot`](https://www.npmjs.com/package/preboot) - Tool that allows you to record and playback any browser events that occur while the client-side application is loading. [Angular Universal uses this to control a server-rendered page and transfer state to the client-side app.](https://github.com/angular/universal/tree/master/modules/preboot). *Required by Angular Universal*
-* `reflect-metadata` - *Required by Angular 2*
-* `rxjs` - A polyfill for the ["Observables specification"](https://github.com/zenparsing/es-observable) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
-* `zone.js` - A polyfill for the ["Zone specification"](https://gist.github.com/mhevery/63fdcdf7c65886051d55) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
+* `reflect-metadata` - Enables dependency injection features via decorators. *Required by Angular 2*
+* `rxjs` - Provides "observables" for asynchronous, event-based program flows. A polyfill for the ["Observables specification"](https://github.com/zenparsing/es-observable) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
+* `zone.js` - Provides execution contexts for asychronous tasks, used for updating the view. A polyfill for the ["Zone specification"](https://gist.github.com/mhevery/63fdcdf7c65886051d55) currently under approval by the committee who determines standards for the JavaScript language. *Required by Angular Universal*
 
 ## Development dependencies (`devDependencies`)
 * [`bootstrap-loader`](https://github.com/shakacode/bootstrap-loader) - Bootstrap loader for WebPack. Used in our `webpack.config.js` to load Bootstrap styles/scripts
 * `bootstrap-sass` - *Required by `bootstrap-loader`.*
 * `bootstrap-sass-loader` - *Required by our webpack build process*
 * [`commander`](https://www.npmjs.com/package/commander) - module which allows you to build commandline interfaces to node.js programs. Used by our `src/proxy.js` to build a commandline enabled proxy.
-* [`concurrently`](https://www.npmjs.com/package/concurrently) - used to run multiple `npm` commands concurrently on Linux, Windows and Mac. Used in our `scripts` in `package.json`
+* [`concurrently`](https://www.npmjs.com/package/concurrently) - used to run multiple `npm` commands/processes concurrently on Linux, Windows and Mac. Used in our `scripts` in `package.json`
 * `copy-webpack-plugin` - Used in our WebPack build process, see `webpack.config.js`
 * `css-loader` - CSS loader for WebPack. Used in our `webpack.config.js` to process .scss files. *Used by `bootstrap-loader`.*
 * `file-loader` - *Required/Used by `url-loader`.*
@@ -69,7 +69,7 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * `style-loader` - Style loader for WebPack. Used in our `webpack.config.js` to process .scss files. *Used by `bootstrap-loader`.* 
 * [`ts-loader`](https://github.com/TypeStrong/ts-loader) - TypeScript loader for WebPack. Used in our `webpack.config.js` to process TypeScript files
 * [`typedoc`](http://typedoc.io/) - Generates documentations from TypeScript comments (like JavaDocs but for TypeScript).
-* [`typescript`](http://www.typescriptlang.org/) - The TypeScript language server and compiler. We use the TypeScript language to build all UI components. See also our [[TypeScript Guidelines]] and our [tsconfig.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/tsconfig.json) configuration file.
+* [`typescript`](http://www.typescriptlang.org/) - The TypeScript language server and compiler/transpiler. We use the TypeScript language to build all UI components. See also our [[TypeScript Guidelines]] and our [tsconfig.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/tsconfig.json) configuration file.
 * [`typings`](https://github.com/typings/typings) - Manager for all third-party TypeScript definitions. See also our [typings.json](https://github.com/DSpace-Labs/angular2-ui-prototype/blob/master/typings.json) for configuration.
 * `url-loader` - URL loader for WebPack. Provides a data URL for files. Used in our `webpack.config.js`.
 * [`webpack`](https://webpack.github.io/docs/configuration.html) - WebPack is a module builder. It essentially builds/transpiles our application (see `webpack.config.js`)
