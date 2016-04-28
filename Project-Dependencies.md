@@ -38,7 +38,7 @@ Per the [Angular 2 dependency recommendations](https://angular.io/docs/ts/latest
 * [`angular2`](https://angular.io/) - UI framework (obviously)
 * `angular2-express-engine` - *Required by Angular Universal*
 * `angular2-hapi-engine` - *Required by Angular Universal*
-* [`angular2-universal-preview`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
+* [`angular2-universal`](https://github.com/angular/universal) (Angular Universal) - Provides server-side Javascript rendering (i.e. "universal" or isomorphic javascript) for Angular 2
 * `angular2-universal-polyfills` - Polyfills for Angular Universal. *Required by Angular Universal*
 * `bootstrap` - Provides [Bootstrap](http://getbootstrap.com/) CSS look and feel
 * `css` - *Required by Angular Universal*
