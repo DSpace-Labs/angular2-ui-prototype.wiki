@@ -4,6 +4,7 @@ This page features various resources to help developers learn more about the tec
 
 ## General Resources
 
+* https://angular.io/styleguide - The official Angular2 for TypeScript Style Guide
 * https://angular.io/docs/ts/latest/ - The official documentation for Angular 2 (with TypeScript). Includes a "5-min quick start", "step-by-step guide" and official API docs
 * https://github.com/angular/angular - The official codebase for Angular 2. Where to submit issues, follow the code progression, etc.
 * http://angularjs.blogspot.com/ - The Angular blog, which contains updates and blog posts from the Angular team.
