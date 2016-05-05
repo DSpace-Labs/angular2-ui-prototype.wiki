@@ -44,5 +44,7 @@ Here's some useful IDE tips for development with Angular 2 / TypeScript.
 * [Atom Editor](https://atom.io/)
   * Atom is more a powerful text editor than full IDE, but has excellent support for TypeScript + Angular 2
   * There's an [`atom-typescript`](https://atom.io/packages/atom-typescript) plugin that provides excellent support for TypeScript
+* In Browser Debugging of Angular 2
+  * https://augury.angular.io/ (for Chrome)
 * In Browser Debugging of TypeScript
   * This blog post goes over the basics of debugging TypeScript in all major browsers (IE 11, Chrome, FF, Opera) using the browser's built-in JS debugging tools: http://www.sitepoint.com/enhance-your-javascript-debugging-with-cross-browser-source-maps/
